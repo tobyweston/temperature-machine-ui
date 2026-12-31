@@ -1,5 +1,11 @@
 # Temperature Machine UI
 
+> [!WARNING]
+> **This project has moved.** The UI now lives in the
+> [`ui` folder of temperature-machine](https://github.com/tobyweston/temperature-machine/tree/master/ui), along with its
+> history. This repository is no longer updated, so please make changes and raise issues
+> [over there](https://github.com/tobyweston/temperature-machine).
+
 A reactive UI for the [temperature-machine](https://github.com/tobyweston/temperature-machine) project to display temperatures from multiple sensors in multiple rooms. Built around the Raspberry Pi and [DS18B20](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/DS18B20.html) temperature sensor.
 
 It runs on whatever the temperature-machine runs on, often a Raspberry Pi Zero, so it's kept small: about 40 KB
